@@ -2,6 +2,8 @@
 
 A Flutter reader for investing, markets, finance, and cryptocurrency RSS feeds. The app downloads public RSS feeds and opens articles in an in-app WebView. Network access is required.
 
+An existing [Android release](https://github.com/dibend/InvestFeed/releases/tag/android) is available for installation. For a fresh build, follow the steps below.
+
 ## Current platform status
 
 | Target | Status |
